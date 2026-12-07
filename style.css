@@ -2,9 +2,8 @@
     margin: 0;
     padding:0;
     font-family: Arial;
-    border: border-box;
+    position:static;
 }
-
 body{
     margin:0;
     padding:0;
@@ -30,9 +29,7 @@ hr{
     background-color: #01288a;
     color: white;
     display: flex;
-   
     justify-content: space-evenly;
-    
 }
 .nav_logo{
     max-height: 50px;
@@ -43,6 +40,7 @@ hr{
 .logo{
     background-image: url("./images/elite_logo3.png");
     background-size: contain;
+    cursor: pointer;
     border: 2px;
     border-radius: 5%;
     height: 50px;
@@ -201,10 +199,7 @@ font-size: 0.90rem ;
     box-sizing: border-box;
      border: 1.5px white solid ;
 }
-/* .panel-blafri{
-font-size: 0.90rem ;
-font-weight: 700;
-} */
+
 .hamburger{
     height: 40px;
     width:60px;
@@ -307,7 +302,7 @@ z-index: 35;
 /** hero section **/
 .hero-section{
     position: relative;
-    height: 500px;
+    height: 600px;
     max-width: 1600px;
     width: 100%;
     align-self: center;
@@ -316,78 +311,14 @@ background-size: cover;
 justify-content: center;
 align-items: flex-end;
 }
-
-.hero-slider {
-  position: relative;
-  width: 100%;
-  height: 400px;
-  overflow: hidden;
+.hero-image{
+    position: relative;
+    height: 600px;
+    max-width: 1600px;
+    width:100%;
+    /* padding: 0px 10px 0px 10px; */
+    display: flex;
 }
-
-.hero-track-container {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-}
-
-.hero-track {
-  display: flex;
-  height: 100%;
-  transition: transform 0.6s ease-in-out;
-}
-
-.hero-track img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  flex-shrink: 0;
-}
-
-/* Arrows */
-.arrow {
-  position: absolute;
-  top: 50%;
-  transform: translateY(-50%);
-  background: rgba(0,0,0,0.5);
-  color: white;
-  border: none;
-  font-size: 30px;
-  padding: 15px;
-  cursor: pointer;
-  z-index: 10;
-}
-
-.arrow.left {
-  left: 10px;
-}
-
-.arrow.right {
-  right: 10px;
-}
-
-
-.dots {
-  position: absolute;
-  bottom: 15px;
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  z-index: 10;
-}
-
-.dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  background: rgba(255,255,255,0.5);
-  cursor: pointer;
-}
-
-.dot.active {
-  background: white;
-}
-
 .hero-msg{
     position: absolute;
     min-height: 40px;
@@ -447,7 +378,6 @@ align-items: flex-end;
     justify-content: space-evenly;
  
     background-color: white;
-    
 }
 .box-content{
 display: flex;
@@ -469,6 +399,7 @@ padding-top: 10px;
 .box-content p{
     font-size: small;
     color: #2162a1;
+    cursor: pointer;
    padding-left: 18px;
    padding-top: 10px;
 }
